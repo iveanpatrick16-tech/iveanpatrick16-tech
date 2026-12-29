@@ -19,6 +19,6 @@ I'm a **B.Tech student specializing in Artificial Intelligence & Machine Learnin
 ---
 
 ### 📫 Connect with Me
-- **LinkedIn:** [Ivean Patrick]([https://linkedin.com]https://www.linkedin.com/in/ivean-patrick-58b77a355?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **LinkedIn:** [Ivean Patrick](https://www.linkedin.com/in/ivean-patrick-58b77a355?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **Email:** iveanpatrick16@gmail.com
 - **Instagram:** [@_simply_ivean]([https://instagram.com_](https://www.instagram.com/_simply_ivean_?fqnt=b3ZkdWNlZ2txeTNu))
