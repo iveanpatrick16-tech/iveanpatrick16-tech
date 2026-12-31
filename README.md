@@ -5,7 +5,7 @@ I'm a **B.Tech student specializing in Artificial Intelligence & Machine Learnin
 ---
 
 ### 🚀 About Me
-- 🎓 **Education:** B.Tech in AI & ML @ Dr. Babasaheb Ambedkar Technological University
+- 🎓 **Education:** B.Tech in AI & ML [@ Dr. Babasaheb Ambedkar Technological University](https://dbatu.ac.in)
 - 📍 **Location:** Pune, India
 - 🌱 **Currently Learning:** Python, Data Structures & Algorithms, and Machine Learning fundamentals
 - 🤝 **Open to:** Collaborating on beginner-friendly open-source projects, hackathons, and study groups
